@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:53:15.106Z",
+  "generatedAt": "2026-12-04T16:58:03.952Z",
   "source": "ESPN scores + official UEFA qualifier pairing validation",
   "fullSync": false,
   "requests": 32,
@@ -42933,8 +42933,8 @@
       "sourceLeague": "esp.1",
       "sourceEventId": "401882761",
       "date": "2026-12-20",
-      "time": "20:00",
-      "kickoff": "2026-12-20T20:00Z",
+      "time": "17:30",
+      "kickoff": "2026-12-20T17:30Z",
       "home": "Getafe",
       "away": "Levante",
       "round": null,
