@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T02:35:04.846Z",
+  "generatedAt": "2026-12-09T16:35:57.801Z",
   "source": "ESPN scores + official UEFA qualifier pairing validation",
   "fullSync": false,
   "requests": 16,
   "failures": [],
-  "postponed": 1,
+  "postponed": 2,
   "uefaConflictsBlocked": 0,
   "uefaPairingsRejected": 0,
   "fixtures": [
@@ -38580,10 +38580,10 @@
       "round": null,
       "stage": "",
       "completed": false,
-      "postponed": false,
-      "statusName": "STATUS_SCHEDULED",
-      "statusDescription": "Scheduled",
-      "statusState": "pre",
+      "postponed": true,
+      "statusName": "STATUS_SUSPENDED",
+      "statusDescription": "Suspended",
+      "statusState": "post",
       "homeScore": null,
       "awayScore": null,
       "penaltyWinner": null
