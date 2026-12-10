@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:50:47.114Z",
+  "generatedAt": "2026-12-10T18:53:10.240Z",
   "policy": "ESPN supplies scores; every qualifier pairing must also appear on the official UEFA qualifying page for that competition. Cross-competition event conflicts are blocked.",
   "officialWindows": {
     "ucl": {
@@ -4316,7 +4316,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_IN_PROGRESS"
       },
       {
         "sourceEventId": "401915500",
@@ -4327,7 +4327,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915494",
@@ -4338,7 +4338,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915492",
@@ -4371,7 +4371,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915496",
@@ -4382,7 +4382,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915486",
@@ -4426,7 +4426,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915487",
@@ -4437,7 +4437,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915498",
@@ -4448,7 +4448,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915489",
@@ -4481,7 +4481,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915432",
@@ -7607,7 +7607,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915794",
@@ -7629,7 +7629,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915792",
@@ -7662,18 +7662,18 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915737",
         "date": "2026-12-10",
         "home": "Kairat Almaty",
         "away": "Universitatea Craiova",
-        "completed": false,
-        "homeScore": null,
-        "awayScore": null,
+        "completed": true,
+        "homeScore": 0,
+        "awayScore": 3,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_FULL_TIME"
       },
       {
         "sourceEventId": "401915735",
@@ -7684,7 +7684,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915798",
@@ -7695,7 +7695,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915628",
@@ -7717,7 +7717,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915733",
@@ -7728,7 +7728,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915630",
@@ -7750,7 +7750,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915796",
@@ -7761,7 +7761,7 @@
         "homeScore": null,
         "awayScore": null,
         "sourceLeague": "uefa.europa.conf",
-        "statusName": "STATUS_SCHEDULED"
+        "statusName": "STATUS_SECOND_HALF"
       },
       {
         "sourceEventId": "401915731",
