@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T08:05:30.010Z",
+  "generatedAt": "2026-12-20T09:43:26.741Z",
   "source": "ESPN scores + official UEFA qualifier pairing validation",
-  "fullSync": false,
-  "requests": 32,
+  "fullSync": true,
+  "requests": 192,
   "failures": [],
   "postponed": 0,
   "uefaConflictsBlocked": 0,
