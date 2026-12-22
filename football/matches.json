@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:37:09.185Z",
+  "generatedAt": "2026-12-22T03:54:45.423Z",
   "source": "ESPN scores + official UEFA qualifier pairing validation",
   "fullSync": false,
   "requests": 32,
@@ -43199,13 +43199,13 @@
       "away": "FC Porto",
       "round": null,
       "stage": "",
-      "completed": false,
+      "completed": true,
       "postponed": false,
-      "statusName": "STATUS_SECOND_HALF",
-      "statusDescription": "Second Half",
-      "statusState": "in",
-      "homeScore": null,
-      "awayScore": null,
+      "statusName": "STATUS_FULL_TIME",
+      "statusDescription": "Full Time",
+      "statusState": "post",
+      "homeScore": 3,
+      "awayScore": 4,
       "penaltyWinner": null
     },
     {
