@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T10:45:29.239Z",
+  "generatedAt": "2026-12-22T11:31:32.397Z",
   "source": "ESPN scores + official UEFA qualifier pairing validation",
-  "fullSync": true,
-  "requests": 192,
+  "fullSync": false,
+  "requests": 32,
   "failures": [],
   "postponed": 0,
   "uefaConflictsBlocked": 0,
@@ -45689,26 +45689,6 @@
       "penaltyWinner": null
     },
     {
-      "competition": "laliga",
-      "sourceLeague": "esp.1",
-      "sourceEventId": "401882737",
-      "date": "2027-01-09",
-      "time": "17:30",
-      "kickoff": "2027-01-09T17:30Z",
-      "home": "Valencia",
-      "away": "Málaga",
-      "round": null,
-      "stage": "",
-      "completed": false,
-      "postponed": false,
-      "statusName": "STATUS_SCHEDULED",
-      "statusDescription": "Scheduled",
-      "statusState": "pre",
-      "homeScore": null,
-      "awayScore": null,
-      "penaltyWinner": null
-    },
-    {
       "competition": "seriea",
       "sourceLeague": "ita.1",
       "sourceEventId": "401875089",
@@ -46017,6 +45997,26 @@
       "kickoff": "2027-01-10T20:00Z",
       "home": "Osasuna",
       "away": "Barcelona",
+      "round": null,
+      "stage": "",
+      "completed": false,
+      "postponed": false,
+      "statusName": "STATUS_SCHEDULED",
+      "statusDescription": "Scheduled",
+      "statusState": "pre",
+      "homeScore": null,
+      "awayScore": null,
+      "penaltyWinner": null
+    },
+    {
+      "competition": "laliga",
+      "sourceLeague": "esp.1",
+      "sourceEventId": "401882737",
+      "date": "2027-01-10",
+      "time": "15:15",
+      "kickoff": "2027-01-10T15:15Z",
+      "home": "Valencia",
+      "away": "Málaga",
       "round": null,
       "stage": "",
       "completed": false,
@@ -79649,6 +79649,6 @@
       "penaltyWinner": null
     }
   ],
-  "uefaRecoveredFromFalseValidation": 0,
+  "uefaRecoveredFromFalseValidation": 104,
   "uefaHardBlocked": 0
 }
