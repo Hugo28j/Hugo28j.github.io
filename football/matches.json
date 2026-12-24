@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:57:16.500Z",
+  "generatedAt": "2026-12-24T00:18:58.353Z",
   "source": "ESPN scores + official UEFA qualifier pairing validation",
   "fullSync": false,
   "requests": 32,
@@ -43299,13 +43299,13 @@
       "away": "AEK Athens",
       "round": null,
       "stage": "",
-      "completed": false,
+      "completed": true,
       "postponed": false,
-      "statusName": "STATUS_SECOND_HALF",
-      "statusDescription": "Second Half",
-      "statusState": "in",
-      "homeScore": null,
-      "awayScore": null,
+      "statusName": "STATUS_FULL_TIME",
+      "statusDescription": "Full Time",
+      "statusState": "post",
+      "homeScore": 1,
+      "awayScore": 1,
       "penaltyWinner": null
     },
     {
