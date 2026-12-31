@@ -49,7 +49,11 @@ function startsMap(){const o={};ALL_TRACKED.forEach(t=>o[t]=clamp(Number(DEFAULT
 function allFixtures(){return FIXTURES.slice()}
 function scoreValue(f){if(!f.completed||f.homeScore==null||f.awayScore==null)return null;const h=Number(f.homeScore),a=Number(f.awayScore);return Number.isInteger(h)&&Number.isInteger(a)&&h>=0&&a>=0?[h,a]:null}
 function penaltyValue(f){return f.penaltyWinner||""}
-function expectation(a,b){return 1/(1+Math.pow(10,(b-a)/Number(DEFAULT_SETTINGS.scale)))}
+function expectation(a,b){
+  const gap = Math.abs(a-b);
+  const scale = gap > 30 ? 35 : gap > 25 ? 40 : gap > 20 ? 45 : Number(DEFAULT_SETTINGS.scale);
+  return 1/(1+Math.pow(10,(b-a)/scale));
+}
 function scoreOutcome(h,a){return h>a?[1,0]:h<a?[0,1]:[.5,.5]}
 function marginMultiplier(h,a){const d=Math.abs(h-a);return Number(DEFAULT_SETTINGS["margin"+Math.min(5,Math.max(1,d))])}
 function strengthFactor(rh,ra,h,a){if(h===a||Math.abs(rh-ra)<1e-9)return 1;const strongerHome=rh>ra,homeWon=h>a;return ((strongerHome&&homeWon)||(!strongerHome&&!homeWon))?Number(DEFAULT_SETTINGS.favoriteFactor):Number(DEFAULT_SETTINGS.upsetFactor)}
