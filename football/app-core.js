@@ -51,7 +51,9 @@ function scoreValue(f){if(!f.completed||f.homeScore==null||f.awayScore==null)ret
 function penaltyValue(f){return f.penaltyWinner||""}
 function expectation(a,b){
   const gap = Math.abs(a-b);
-  const scale = gap > 30 ? 35 : gap > 25 ? 40 : gap > 20 ? 45 : Number(DEFAULT_SETTINGS.scale);
+  const scale = gap <= 20 ? Number(DEFAULT_SETTINGS.scale)
+    : gap >= 35 ? 25
+    : 50 - 5 * (6 ** ((gap - 20) / 15) - 1);
   return 1/(1+Math.pow(10,(b-a)/scale));
 }
 function scoreOutcome(h,a){return h>a?[1,0]:h<a?[0,1]:[.5,.5]}
