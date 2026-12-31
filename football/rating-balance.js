@@ -4,7 +4,7 @@
 // close to zero-sum over time (apart from hard min/max clamps).
 (function(){
   // Evaluate the pre-match rating: <50, 50-75, 75-85, 85-90,
-  // 90-95 and 95+. Only the highest matching tier applies.
+  // 90-95, 95-100 and 100+. Only the highest matching tier applies.
   function tierAdjustmentFactor(delta,rating){
     if(!delta)return 1;
     const s=DEFAULT_SETTINGS;
@@ -15,6 +15,7 @@
       if(rating>=s.goodThreshold)return Number(s.goodWinFactor);
       if(rating<s.lowThreshold)return Number(s.lowWinFactor);
     }else{
+      if(rating>=s.centuryThreshold)return Number(s.centuryLossFactor);
       if(rating>=s.ultraThreshold)return Number(s.ultraLossFactor);
       if(rating>=s.eliteThreshold)return Number(s.eliteLossFactor);
       if(rating>=s.topThreshold)return Number(s.topLossFactor);
